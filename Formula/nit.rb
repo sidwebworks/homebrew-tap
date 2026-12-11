@@ -1,28 +1,28 @@
 class Nit < Formula
   desc "Keyboard-first local code review, with Claude as a second reader"
   homepage "https://sidwebworks.com/things/nit"
-  version "1.15.0"
+  version "1.15.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/sidwebworks/nit/releases/download/v1.15.0/nit-darwin-arm64.tar.gz"
-      sha256 "84ae12884d3b6c38c8a65b2419b9206b01340e34c3506777c6b02fe10a3f28c3"
+      url "https://github.com/sidwebworks/nit/releases/download/v1.15.1/nit-darwin-arm64.tar.gz"
+      sha256 "4859dd467812a1c53e0a8401db019b592fc615f73613696cc4a9c204e4e5355a"
     end
     on_intel do
-      url "https://github.com/sidwebworks/nit/releases/download/v1.15.0/nit-darwin-x64.tar.gz"
-      sha256 "1db30fad36d24d11fb8da1a8e5fd1c6ee72608e190fb16da8fa70c7d41b7bef8"
+      url "https://github.com/sidwebworks/nit/releases/download/v1.15.1/nit-darwin-x64.tar.gz"
+      sha256 "3c14235b4b07ef5f97dd2d061505b331e9125b3be2e750932b1a238207cabfda"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sidwebworks/nit/releases/download/v1.15.0/nit-linux-arm64.tar.gz"
-      sha256 "6d5b8049b70c607c0e4b2063806c0df837b07716c4a99d6caa3aaef80871afcb"
+      url "https://github.com/sidwebworks/nit/releases/download/v1.15.1/nit-linux-arm64.tar.gz"
+      sha256 "17c1664cc708d2d45eda759e2ff4ac5136cca78440e3bae9744954e4ad53a08f"
     end
     on_intel do
-      url "https://github.com/sidwebworks/nit/releases/download/v1.15.0/nit-linux-x64.tar.gz"
-      sha256 "2b3312460c4687f8fbb56c4ef13453dfc6b73545090a35d176e0397b2605a96b"
+      url "https://github.com/sidwebworks/nit/releases/download/v1.15.1/nit-linux-x64.tar.gz"
+      sha256 "530769e14d457c8c786ed47bd314262e19cda30d8ccebcc25b446c55c6026fe4"
     end
   end
 
